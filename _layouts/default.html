@@ -1,51 +1,758 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.name }} – {{ site.description }}</title>
-
     {% include meta.html %}
-
-    <!--[if lt IE 9]>
-      <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
-
-    <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
-    <link rel="alternate" type="application/rss+xml" title="{{ site.name }} - {{ site.description }}" href="{{ site.baseurl }}/feed.xml" />
-
-    <!-- Created with Jekyll Now - http://github.com/barryclark/jekyll-now -->
   </head>
 
-  <body>
-    <div class="wrapper-masthead">
-      <div class="container">
-        <header class="masthead clearfix">
-          <a href="{{ site.baseurl }}/" class="site-avatar"><img src="{{ site.avatar }}" /></a>
+  <body><header class="it-header-wrapper">
+<div class="it-header-slim-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-slim-wrapper-content">
+<div class="nav-mobile">
 
-          <div class="site-info">
-            <h1 class="site-name"><a href="{{ site.baseurl }}/">{{ site.name }}</a></h1>
-            <p class="site-description">{{ site.description }}</p>
-          </div>
+<a href="https://www.miur.gov.it/" target="_blank" title="Link ministero istruzione"><img src="/pvw2/img/logo-ministero-black.png" class="img-ministero" alt="Logo ministero istruzione"></a>
 
-          <nav>
-            <a href="{{ site.baseurl }}/">Blog</a>
-            <a href="{{ site.baseurl }}/about">About</a>
-          </nav>
-        </header>
-      </div>
-    </div>
 
-    <div id="main" role="main" class="container">
-      {{ content }}
-    </div>
+</div>
+<!-- Sezione Autenticazione / Scelta Lingua -->
+<div class="header-slim-right-zone">
+<!-- multilang space -->
 
-    <div class="wrapper-footer">
-      <div class="container">
-        <footer class="footer">
-          {% include svg-icons.html %}
-        </footer>
-      </div>
-    </div>
+<div class="it-access-top-wrapper">
 
-    {% include analytics.html %}
-  </body>
-</html>
+<button class="btn btn-primary btn-sm" data-toggle="modal" data-target="#LoginModalForm"><i aria-hidden="true" class="fa fa-user-circle"></i> Accedi</button>
+
+
+</div>
+</div>
+
+<!-- Modal cerca -->
+
+<div class="modal fade" id="searchModal" tabindex="-1" role="dialog" aria-labelledby="searchModalTitle" style="display: none;" aria-hidden="true">
+<div class="modal-dialog" role="document">
+<div class="modal-content">
+<form role="search" action="/cerca">
+<div class="modal-header-fullsrc">
+<div class="container">
+<div class="row">
+<div class="col-11">
+<h2 class="modal-title" id="searchModalTitle">
+Cerca
+</h2>
+</div>
+<div class="col-1 pt-xl-3 pt-2">
+<button type="button" class="close" data-dismiss="modal" aria-label="Chiudi ricerca" aria-hidden="false">
+<svg class="icon">
+<use xlink:href="/pvw2/img/sprite.svg#it-close-big"></use>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="modal-body-search">
+<div class="container">
+<div class="row" aria-hidden="false">
+<div class="col-lg-12 col-md-12 col-sm-12">
+<div class="form-group">
+<div class="input-group">
+<label for="cerca-txt" class="sr-only active" style="transition: none;">Cerca</label>
+<input type="hidden" name="tipo" value="cerca">
+<input type="text" name="cerca_sito" class="form-control" id="cerca-txt" placeholder="Cerca nel sito" data-element="search-modal-input">
+<div class="input-group-append">
+<button type="submit" class="btn btn-secondary mt-2" data-element="search-submit">Cerca</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-12">
+
+<fieldset class="mb-3">
+<legend>Filtra per tag</legend>
+
+<a href="/cerca?tag=attività extracurricolari"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Attività extracurricolari</span></a>
+
+
+</fieldset>
+
+
+<fieldset class="mb-3">
+<legend>Filtra per argomento</legend>
+
+<a href="/cerca?tag=consigli di classe"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Consigli di classe</span></a>
+
+
+<a href="/cerca?tag=consigli di istituto"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Consigli di istituto</span></a>
+
+
+<a href="/cerca?tag=didattica"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Didattica</span></a>
+
+
+<a href="/cerca?tag=disegno"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Disegno</span></a>
+
+
+<a href="/cerca?tag=educazione tecnica"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Educazione tecnica</span></a>
+
+
+<a href="/cerca?tag=istituto"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Istituto</span></a>
+
+
+<a href="/cerca?tag=italiano"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Italiano</span></a>
+
+
+<a href="/cerca?tag=latino"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Latino</span></a>
+
+
+<a href="/cerca?tag=lettere"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Lettere</span></a>
+
+
+<a href="/cerca?tag=offerta formativa"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Offerta formativa</span></a>
+
+
+<a href="/cerca?tag=organigramma"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Organigramma</span></a>
+
+
+<a href="/cerca?tag=presidenza"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Presidenza</span></a>
+
+
+<a href="/cerca?tag=regolamento d'istituto"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Regolamento d'istituto</span></a>
+
+
+<a href="/cerca?tag=scambi culturali"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Scambi culturali</span></a>
+
+
+<a href="/cerca?tag=sedi"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Sedi</span></a>
+
+
+<a href="/cerca?tag=segreteria"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Segreteria</span></a>
+
+
+<a href="/cerca?tag=sicurezza"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Sicurezza</span></a>
+
+
+<a href="/cerca?tag=storia"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Storia</span></a>
+
+
+<a href="/cerca?tag=storia dell'arte"><span class="badge badge-outline-primary rounded-pill p-2 mb-2">Storia dell'arte</span></a>
+
+
+</fieldset>
+
+
+</div>
+</div>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+
+
+<!-- /Modal cerca -->
+
+<!-- Modal Login -->
+<div class="modal fade" id="LoginModalForm" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+<div class="modal-dialog" role="document">
+<div class="modal-content login-form">
+<div class="modal-testata text-center">
+<h3 class="modal-title w-100 dark-grey-text font-weight-bold my-3" id="myModalLabel"><strong>Accedi</strong></h3>
+<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span class="sr-only">button close</span>
+<span aria-hidden="true">×</span>
+</button>
+</div>
+<div class="modal-body mx-4">
+<div class="md-form mb-5">
+<input type="email" id="accedi-mail" class="form-control validate">
+<label data-error="wrong" data-success="right" for="accedi-mail">Nome Utente</label>
+</div>
+<div class="md-form pb-3">
+<input type="password" id="accedi-pwd" class="form-control validate">
+<label data-error="wrong" data-success="right" for="accedi-pwd">Password</label>
+<p class="font-small color-text d-flex justify-content-end"><a href="#" class="color-text ml-1 pwd-reset">Password dimenticata?</a></p>
+</div>
+<div class="md-form pb-1">
+<div class="alert alert-danger accedi-error d-none" role="alert">
+
+</div>
+</div>
+<div class="text-center mb-3">
+<input type="button" value="Accedi" class="btn color-box btn-block btn-rounded z-depth-1a btn-accedi">
+</div>
+<div class="text-center mb-3">
+-
+</div>
+<div class="text-center mb-3">
+<a href="#" class="spid_btn italia-it-button italia-it-button-size-m button-spid" aria-haspopup="true" aria-expanded="false" onclick="window.location.href='https://web.spaggiari.eu/home/app/default/loginsp.php?act=spidLoginPV&amp;custcode=PNII0005&amp;fin=https%3A%2F%2Fwww.leomajor.edu.it%2Fpvw2%2Fapp%2Fdefault%2Fpvwauthspid.php%3Fact%3DloginSPID%26rel%3DaHR0cHM6Ly93d3cubGVvbWFqb3IuZWR1Lml0Lw%3D%3D'">
+<span class="italia-it-button-icon">
+<img src="/home/img/spid_btn/spid-ico-circle-bb.svg" onerror="this.src='/home/img/spid_btn/spid-ico-circle-bb.png'; this.onerror=null;" alt="">
+</span>
+<span class="italia-it-button-text">Entra con SPID</span>
+</a>
+<a href="#" class="spid_btn italia-it-button italia-it-button-size-m button-spid" aria-haspopup="true" aria-expanded="false" onclick="window.location.href='https://web.spaggiari.eu/home/app/default/loginsp.php?act=spidLoginPV&amp;custcode=PNII0005&amp;fin=https%3A%2F%2Fwww.leomajor.edu.it%2Fpvw2%2Fapp%2Fdefault%2Fpvwauthspid.php%3Fact%3DloginSPID%26rel%3DaHR0cHM6Ly93d3cubGVvbWFqb3IuZWR1Lml0Lw%3D%3D'">
+<span class="italia-it-button-icon">
+<img src="/home/img/cie-graphics-master/SVG/Logo_CIE_ID.svg" onerror="this.src='/home/img/cie-graphics-master/PNG/entra con cie.png'; this.onerror=null;" alt="">
+</span>
+<span class="italia-it-button-text">Entra con CIE</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- /Modal Login -->
+
+<!-- Modal selezione utente -->
+<div class="modal fade" id="UserSelectModalForm" tabindex="-1" role="dialog" aria-labelledby="myModalLabel2" aria-hidden="true">
+<div class="modal-dialog" role="document">
+<div class="modal-content login-form">
+<div class="modal-testata text-center">
+<h3 class="modal-title w-100 dark-grey-text font-weight-bold my-3" id="myModalLabel2"><strong>Seleziona utente</strong></h3>
+<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span class="sr-only">button close</span>
+<span aria-hidden="true">×</span>
+</button>
+</div>
+<div class="modal-body mx-4">
+
+</div>
+</div>
+</div>
+</div>
+<!-- /Modal selezione utente -->
+
+<!-- Modal pwd dimenticata -->
+<div class="modal fade" id="ForgotPwdModalForm" tabindex="-1" role="dialog" aria-labelledby="myModalLabel3" aria-hidden="true">
+<div class="modal-dialog" role="document">
+<div class="modal-content login-form">
+<div class="modal-testata text-center">
+<h3 class="modal-title w-100 dark-grey-text font-weight-bold my-3" id="myModalLabel3"><strong>Recupero password</strong></h3>
+<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span class="sr-only">button close</span>
+<span aria-hidden="true">×</span>
+</button>
+</div>
+<div class="modal-body mx-4">
+<form id="pvw-reminder-form">
+<div class="md-form pb-3">
+<input type="email" id="forgot-mail" name="eml" class="form-control validate">
+<label data-error="wrong" data-success="right" for="forgot-mail">E-mail</label>
+<small>Verrà inviato un messaggio all'indirizzo indicato con le istruzioni necessarie.</small><br><br>
+<small>Non hai una e-mail associata al nome utente? Effettua il reset della password tramite la
+<a href="https://web.spaggiari.eu" target="_blank">Login Spaggiari</a></small>
+</div>
+<div class="md-form pb-1">
+<div class="realperson-challenge"><div class="realperson-text">*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;*****&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;******&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;<br>&nbsp;*&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;<br>&nbsp;&nbsp;*&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;******&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;******&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;*&nbsp;&nbsp;*&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;*****&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;*&nbsp;*&nbsp;*&nbsp;*&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;**&nbsp;&nbsp;&nbsp;**&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;****&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;******&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;<br></div><div class="realperson-regen"><i class="fas fa-sync-alt"></i> rigenera codice</div></div><input type="text" name="captcha" class="captcha is-realperson" placeholder="Codice di controllo">
+</div>
+<div class="md-form pb-1">
+<div class="alert alert-success reset-success d-none" role="alert">
+E-mail inviata, si prega di controllare la casella di posta elettronica!
+</div>
+</div>
+<div class="md-form pb-1">
+<div class="alert alert-danger reset-error d-none" role="alert">
+
+</div>
+</div>
+<div class="text-center mb-3">
+<input type="hidden" value="akRSPWRQ" name="a">
+<input type="button" value="Invia" class="btn color-box btn-block btn-rounded z-depth-1a btn-reminder">
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- /Modal pwd dimenticata -->
+
+<!-- Modal vari -->
+<div class="modal fade" tabindex="-1" role="dialog" id="error-modal" data-backdrop="static" data-keyboard="false">
+<div class="modal-dialog modal-dialog-centered" role="document">
+<div class="modal-content">
+<div class="modal-header">
+<span class="modal-title"><strong>Errore</strong></span>
+</div>
+<div class="modal-body">
+<div class="row">
+<div class="col-12 text-center mt-1">
+<i aria-hidden="true" class="fas fa-times-circle error-modal-icon"></i>
+<p class="error-modal-text text-center mt-2 mb-0"></p>
+</div>
+</div>
+</div>
+<div class="modal-footer">
+<button type="button" class="btn btn-secondary btn-azione" data-dismiss="modal">Chiudi</button>
+</div>
+</div>
+</div>
+</div>
+<div class="modal fade" tabindex="-1" role="dialog" id="ok-modal" data-backdrop="static" data-keyboard="false">
+<div class="modal-dialog modal-dialog-centered" role="document">
+<div class="modal-content">
+<div class="modal-header">
+<span class="modal-title"><strong>Successo</strong></span>
+</div>
+<div class="modal-body">
+<div class="row">
+<div class="col-12 text-center mt-1">
+<i aria-hidden="true" class="fas fa-check-circle ok-modal-icon"></i>
+<p class="ok-modal-text text-center mt-2 mb-0"></p>
+</div>
+</div>
+</div>
+<div class="modal-footer">
+<button type="button" class="btn btn-secondary btn-azione" data-dismiss="modal">Chiudi</button>
+</div>
+</div>
+</div>
+</div>
+<div class="modal fade" tabindex="-1" role="dialog" id="info-modal" data-backdrop="static" data-keyboard="false">
+<div class="modal-dialog modal-dialog-centered" role="document">
+<div class="modal-content">
+<div class="modal-header">
+<span class="modal-title"><strong>Informazione</strong></span>
+</div>
+<div class="modal-body">
+<div class="row">
+<div class="col-12 text-center mt-1">
+<i aria-hidden="true" class="fas fa-info-circle info-modal-icon"></i>
+<p class="info-modal-text text-center mt-2 mb-0"></p>
+</div>
+</div>
+</div>
+<div class="modal-footer">
+<button type="button" class="btn btn-secondary btn-azione" data-dismiss="modal">Chiudi</button>
+</div>
+</div>
+</div>
+</div>
+<div class="modal fade" tabindex="-1" role="dialog" id="loading-modal" data-backdrop="static" data-keyboard="false">
+<div class="modal-dialog modal-dialog-centered" role="document">
+<div class="modal-content">
+<div class="modal-header">
+<span class="modal-title" style="font-weight:bold">Attendere...</span>
+</div>
+<div class="modal-body">
+<div class="row">
+<div class="col-12 text-center py-5 px-5">
+<div class="d-flex justify-content-center">
+<div class="spinner-border" role="status"></div>
+</div>
+Attendere il completamento dell'operazione...
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="modal fade" id="sp-event-modal" tabindex="-1" role="dialog" aria-hidden="true">
+<div class="modal-dialog modal-xl" role="document">
+<div class="modal-content">
+<div class="modal-body mx-4">
+
+</div>
+<div class="modal-footer">
+<div class="btn-modal-fixed-top-right">
+<button type="button" class="btn btn-outline-secondary btn-modal-close" data-dismiss="modal" data-tooltip="tooltip" title="" data-original-title="Chiudi">
+<span class="sr-only">Chiudi</span>
+<svg class="icon">
+<use xlink:href="/pvw2/img/sprite.svg#it-close-big"></use>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="modal fade" id="content-modal" tabindex="-1" role="dialog" aria-hidden="true">
+<div class="modal-dialog modal-xl" role="document">
+<div class="modal-content">
+<div class="modal-body">
+
+</div>
+<div class="modal-footer">
+<div class="btn-modal-fixed-top-right">
+<button type="button" class="btn btn-outline-secondary btn-modal-close" data-dismiss="modal" data-tooltip="tooltip" title="" data-original-title="Chiudi">
+<span class="sr-only">Chiudi</span>
+<svg class="icon">
+<use xlink:href="/pvw2/img/sprite.svg#it-close-big"></use>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="modal fade" id="confirm-modal" tabindex="-1" role="dialog" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered" role="document">
+<div class="modal-content">
+<div class="modal-header">
+<span class="modal-title" style="font-weight:bold">Conferma</span>
+</div>
+<div class="modal-body">
+<div class="confirm-modal-text"></div>
+</div>
+<div class="modal-footer">
+<button type="button" class="btn btn-secondary" data-dismiss="modal">Annulla</button>
+<button type="button" class="btn btn-primary" data-dismiss="modal">Conferma</button>
+</div>
+</div>
+</div>
+</div>
+<!-- /Modal vari -->
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="it-nav-wrapper">
+<div class="it-header-center-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<div class="it-header-center-content-wrapper">
+<div class="it-brand-wrapper">
+<a href="/" title="Torna alla homepage">
+
+<h1>
+<span class="media">
+<img class="align-self-center logo_scuola" src="https://scaling.spaggiari.eu/PNII0005/logo/89.png&amp;rs=%2FtccTw2MgxYfdxRYmYOB6HjkoZcUOGTiYi6QRxuVV5sOGTp63rmnr%2BRTYVh7%2BFO%2FGwXtspJHA9p4BXfBXCcE%2BNfMTv1f63V8Ma7anOoEpmr1vY686jQADlCXWoD41fhLPKDeb5KzEXlN3xj5VLED2HK76ruGkCrzhAMWUaH%2BXdg%3D" alt="Liceo Leopardi - Majorana">
+
+</span>
+</h1>
+
+
+</a>
+</div>
+<div class="it-right-zone">
+<div class="it-search-wrapper">
+<div class="hidden-xs search" style="float:right;">
+<div class="pull-right">
+<span class="input-group-btn">
+<button class="btn-search search-link rounded-icon" type="button" data-toggle="modal" data-target="#searchModal" aria-label="Apri ricerca" data-element="search-modal-button">
+<svg class="icon">
+<use xlink:href="/pvw2/img/sprite.svg#it-search"></use>
+</svg>
+</button>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<div id="navigation-bar" class="it-header-navbar-wrapper">
+<div class="container">
+<div class="row">
+<div class="col-12">
+<nav class="navbar navbar-expand-lg has-megamenu" aria-label="Menu principale">
+<button class="custom-navbar-toggler" type="button" aria-controls="nav10" aria-expanded="false" aria-label="Toggle navigation" data-target="#nav10">
+<svg class="icon">
+<use xlink:href="/pvw2/img/sprite.svg#it-burger"></use>
+</svg>
+</button>
+<div class="navbar-collapsable" id="nav10">
+<div class="overlay"></div>
+<div class="close-div sr-only">
+<button class="btn close-menu" type="button"><span class="it-close"></span>close</button>
+</div>
+<div class="menu-wrapper">
+<ul class="navbar-nav" data-element="menu">
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+<span>Scuola</span>
+<svg class="icon icon-xs">
+<use xlink:href="/pvw2/img/sprite.svg#it-expand"></use>
+</svg>
+</a>
+
+<div class="dropdown-menu">
+<div class="link-list-wrapper">
+<ul class="link-list" data-element="school-submenu">
+
+<li class="d-none">
+<a class="list-item" href="/panoramica/Scuola" target="_self" data-element="overview">
+<span><strong>Panoramica</strong></span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/presentazione" target="_self">
+<span>Presentazione</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/luoghi" target="_self" data-element="school-locations">
+<span>I luoghi</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/persone" target="_self">
+<span>Le persone</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/i-numeri-della-scuola" target="_self">
+<span>I numeri della scuola</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/carte-della-scuola" target="_self">
+<span>Le carte della scuola</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/organizzazione" target="_self">
+<span>Organizzazione</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/la-storia" target="_self">
+<span>La storia</span>
+</a>
+</li>
+
+
+</ul>
+</div>
+</div>
+</li>
+
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+<span>Servizi</span>
+<svg class="icon icon-xs">
+<use xlink:href="/pvw2/img/sprite.svg#it-expand"></use>
+</svg>
+</a>
+
+<div class="dropdown-menu">
+<div class="link-list-wrapper">
+<ul class="link-list" data-element="services-submenu">
+
+<li class="d-none">
+<a class="list-item" href="/panoramica/Servizi" target="_self" data-element="overview">
+<span><strong>Panoramica</strong></span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/servizi-famiglie" target="_self" data-element="service-type">
+<span>Famiglie e studenti</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/servizi-personale" target="_self" data-element="service-type">
+<span>Personale scolastico</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/percorsi-studio" target="_self">
+<span>Percorsi di studio</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/orientamento-in-entrata" target="_self">
+<span>Orientamento</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/pagina-destinata-ai-docenti" target="_self">
+<span>Area Riservata ai Docenti</span>
+</a>
+</li>
+
+
+</ul>
+</div>
+</div>
+</li>
+
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+<span>Novità</span>
+<svg class="icon icon-xs">
+<use xlink:href="/pvw2/img/sprite.svg#it-expand"></use>
+</svg>
+</a>
+
+<div class="dropdown-menu">
+<div class="link-list-wrapper">
+<ul class="link-list" data-element="news-submenu">
+
+<li class="d-none">
+<a class="list-item" href="/panoramica/Novit%C3%A0" target="_self" data-element="overview">
+<span><strong>Panoramica</strong></span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/archivio-news" target="_self">
+<span>Le notizie</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/comunicati" target="_self">
+<span>Le circolari</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/calendario-eventi" target="_self">
+<span>Calendario eventi</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/albo-online" target="_self">
+<span>Albo online</span>
+</a>
+</li>
+
+
+</ul>
+</div>
+</div>
+</li>
+
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">
+<span>Didattica</span>
+<svg class="icon icon-xs">
+<use xlink:href="/pvw2/img/sprite.svg#it-expand"></use>
+</svg>
+</a>
+
+<div class="dropdown-menu">
+<div class="link-list-wrapper">
+<ul class="link-list" data-element="teaching-submenu">
+
+<li class="d-none">
+<a class="list-item" href="/panoramica/Didattica" target="_self" data-element="overview">
+<span><strong>Panoramica</strong></span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/offerta-formativa" target="_self">
+<span>Offerta formativa</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/progetti" target="_self">
+<span>I progetti delle classi</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/orario-delle-lezioni" target="_self">
+<span>Orario delle lezioni</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/percorsi-per-le-competenze-trasversali-e-per-lorientamento" target="_self">
+<span>FSL (ex pcto)</span>
+</a>
+</li>
+
+
+<li>
+<a class="list-item" href="/pagine/esame-di-stato" target="_self">
+<span>Esame di Stato</span>
+</a>
+</li>
+
+
+</ul>
+</div>
+</div>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="/pagine/contatti" target="_self">
+<span>Contatti</span>
+</a>
+</li>
+
+
+</ul>
+<div class="it-search-wrapper">
+<div class="hidden-desk search" style="float:left;">
+<div class="pull-right">
+<form class="navbar-right" role="search" action="/cerca">
+<div class="input-group search-shadow">
+<label for="cerca-mobile" class="sr-only active" style="transition: none;">Campo di ricerca per le pagine del sito</label>
+<input type="hidden" name="tipo" value="cerca">
+<input id="cerca-mobile" type="text" name="cerca_sito" class="form-control" placeholder="Cerca nel sito">
+<span class="input-group-btn">
+<button class="btn-search search-link rounded-icon" type="submit">
+<svg class="icon">
+<use xlink:href="/pvw2/img/sprite.svg#it-search"></use>
+</svg>
+</button>
+</span>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+
+
+</div>
+</header>
+
+
+
+{{ content }}
